@@ -95,7 +95,7 @@ const THREADS: Thread[] = [
   },
   {
     id: "t6",
-    title: "Storm claims by postcode",
+    title: "Storm claims by ZIP code",
     group: "Previous 7 days",
     pinned: false,
   },

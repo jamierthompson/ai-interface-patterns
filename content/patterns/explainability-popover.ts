@@ -93,7 +93,7 @@ export const explainabilityPopover: Pattern = {
   dos: [
     "Show the reasons a person could check or dispute.",
     "Name the specific records that were read.",
-    "Say what was not used, such as name, age or postcode.",
+    "Say what was not used, such as name, age or ZIP code.",
     "Give a control that changes the outcome, not only a description of it.",
   ],
   donts: [

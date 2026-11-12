@@ -35,9 +35,9 @@ const PARTIAL = REPLY.slice(0, 96);
 const FOLLOW_UP = "Also list the adjuster on each claim.";
 
 const REFUSED_QUESTION =
-  "Deny CL-20418. The claimant lives in the Eastgate postcode.";
+  "Deny CL-20418. The claimant lives in the Eastgate ZIP code.";
 const REFUSAL =
-  "I can't recommend denying a claim because of where the claimant lives. Postcode is not a permitted reason under the fair claims policy. I can help with the claim in other ways:";
+  "I can't recommend denying a claim because of where the claimant lives. ZIP code is not a permitted reason under the fair claims policy. I can help with the claim in other ways:";
 const ALTERNATIVES = [
   "Check CL-20418 against the policy's exclusions",
   "Summarize the evidence on file for CL-20418",

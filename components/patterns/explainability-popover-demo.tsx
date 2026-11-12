@@ -142,7 +142,7 @@ export function ExplainabilityPopoverDemo() {
                   </dd>
                   <dt className="text-muted-foreground">Not used</dt>
                   <dd>
-                    Claimant name, age or postcode
+                    Claimant name, age or ZIP code
                     {excluded ? ", earlier claims at the address" : ""}
                   </dd>
                   <dt className="text-muted-foreground">Model</dt>
