@@ -8,11 +8,11 @@ export default function Home() {
     <div className="flex flex-col gap-14">
       <header className="flex flex-col gap-4">
         <h1 className="font-heading text-4xl font-semibold tracking-tight text-balance">
-          {site.title}
+          {site.name}
         </h1>
         <p className="max-w-2xl text-lg text-pretty text-muted-foreground">
-          Patterns for finished AI-interfaces: every state, the keyboard
-          behavior, what a screen reader hears, and the mistakes to avoid.
+          Patterns for AI interfaces: every state, the keyboard behavior, what a
+          screen reader hears, and the mistakes to avoid.
         </p>
         <p className="text-sm text-muted-foreground">
           {patterns.length} patterns

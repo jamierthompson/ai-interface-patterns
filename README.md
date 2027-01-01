@@ -1,6 +1,6 @@
-# Lacquer
+# AI Interface Patterns
 
-**AI-interface patterns, finished.** A collection of interactive AI-interface patterns for design engineers.
+A collection of interactive AI-interface patterns for design engineers.
 
 Every pattern has a live demo. Demos that stream play scripted replies in the browser, so there is no model, no server and no API key, and every state can be forced on demand.
 

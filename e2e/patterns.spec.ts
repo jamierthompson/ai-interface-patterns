@@ -14,7 +14,7 @@ async function violations(builder: AxeBuilder) {
 }
 
 const routes = [
-  { path: "/", heading: "AI-interface patterns, finished" },
+  { path: "/", heading: "AI Interface Patterns" },
   ...patterns.map((pattern) => ({
     path: `/patterns/${pattern.id}`,
     heading: pattern.name,
