@@ -31,13 +31,8 @@ export function AppSidebar({ sections }: { sections: NavSection[] }) {
         <SidebarHeader>
           <SidebarMenu>
             <SidebarMenuItem>
-              <SidebarMenuButton size="lg" render={<Link href="/" />}>
-                <span className="grid leading-tight">
-                  <span className="font-semibold">{site.name}</span>
-                  <span className="text-xs text-muted-foreground">
-                    AI interface patterns
-                  </span>
-                </span>
+              <SidebarMenuButton render={<Link href="/" />}>
+                <span className="font-semibold">{site.name}</span>
               </SidebarMenuButton>
             </SidebarMenuItem>
           </SidebarMenu>

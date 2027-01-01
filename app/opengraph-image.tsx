@@ -1,7 +1,7 @@
 import { ImageResponse } from "next/og";
 import { site } from "@/lib/site";
 
-export const alt = site.title;
+export const alt = site.name;
 export const size = { width: 1200, height: 630 };
 export const contentType = "image/png";
 
@@ -13,16 +13,15 @@ export default function OpenGraphImage() {
         height: "100%",
         display: "flex",
         flexDirection: "column",
-        justifyContent: "space-between",
+        justifyContent: "flex-end",
         padding: 80,
         background: "#0a0a0a",
         color: "#fafafa",
       }}
     >
-      <div style={{ fontSize: 32, color: "#a3a3a3" }}>{site.name}</div>
       <div style={{ display: "flex", flexDirection: "column", gap: 24 }}>
         <div style={{ fontSize: 84, fontWeight: 600, letterSpacing: -2 }}>
-          {site.title}
+          {site.name}
         </div>
         <div style={{ fontSize: 34, color: "#a3a3a3", maxWidth: 900 }}>
           States, keyboard behavior and accessibility for AI-interfaces.
