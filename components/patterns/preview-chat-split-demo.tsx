@@ -84,8 +84,8 @@ const previewDoc = (build: number) => `<!doctype html>
 </style>
 </head>
 <body>
-<main>
-<h1>New claim: Riverside</h1>
+<main aria-labelledby="title">
+<h1 id="title">New claim: Riverside</h1>
 <form onsubmit="return false">
 ${fieldsFor(build)
   .map(
