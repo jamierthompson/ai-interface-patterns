@@ -1,5 +1,5 @@
 import AxeBuilder from "@axe-core/playwright";
-import { expect, test } from "@playwright/test";
+import { expect, type Page, test } from "@playwright/test";
 import { patterns } from "../content/patterns";
 
 /** One readable line per failing node, so a failure names what to fix. */
@@ -11,6 +11,21 @@ async function violations(builder: AxeBuilder) {
         `${violation.id}: ${node.target.join(" ")} — ${node.failureSummary?.split("\n")[1]?.trim() ?? ""}`,
     ),
   );
+}
+
+/**
+ * Opens a page with motion off, so axe never measures a color part-way through
+ * a fade, and waits for embedded pages, whose landmarks count toward the host's.
+ */
+async function open(page: Page, path: string) {
+  await page.goto(path);
+  await page.addStyleTag({
+    content:
+      "*, *::before, *::after { animation: none !important; transition: none !important; }",
+  });
+  for (const frame of await page.locator("iframe").all()) {
+    await frame.contentFrame().locator("body > *").first().waitFor();
+  }
 }
 
 const routes = [
@@ -29,7 +44,7 @@ for (const colorScheme of ["light", "dark"] as const) {
       test(`${route.path} renders with no accessibility violations`, async ({
         page,
       }) => {
-        await page.goto(route.path);
+        await open(page, route.path);
         await expect(
           page.getByRole("heading", { level: 1, name: route.heading }),
         ).toBeVisible();
@@ -42,7 +57,7 @@ for (const colorScheme of ["light", "dark"] as const) {
 
 for (const pattern of patterns) {
   test(`${pattern.id}: every demo state passes axe`, async ({ page }) => {
-    await page.goto(`/patterns/${pattern.id}`);
+    await open(page, `/patterns/${pattern.id}`);
     const states = page
       .getByRole("group", { name: "State" })
       .getByRole("button");
