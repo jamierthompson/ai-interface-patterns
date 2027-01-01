@@ -23,8 +23,8 @@ export default function OpenGraphImage() {
         <div style={{ fontSize: 84, fontWeight: 600, letterSpacing: -2 }}>
           {site.name}
         </div>
-        <div style={{ fontSize: 34, color: "#a3a3a3", maxWidth: 900 }}>
-          States, keyboard behavior and accessibility for AI-interfaces.
+        <div style={{ fontSize: 34, color: "#a3a3a3" }}>
+          States, keyboard behavior and accessibility for AI interfaces.
         </div>
       </div>
     </div>,
